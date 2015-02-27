@@ -14,4 +14,4 @@ Two options helped to speed up the process
     * If its set to true, it refreshes your whole workdirectory on each accept to determine if you might have conflicts. Due the fact that we never check in stuff and only accept one change after another, we can safely set this to false. However it looks like it doesnt stop refreshing completely, but reduce it. In case there might be a conflict the conflicting files will get copied into the jazz-shred folder in your workdirectory.
     * This helped a lot in terms of speed gain
 
-
+An old description of some options can be found [here] (https://jazz.net/help-dev/clm/index.jsp?re=1&topic=/com.ibm.team.scm.doc/topics/r_scm_cli_preferences_properties.html&scope=null)
