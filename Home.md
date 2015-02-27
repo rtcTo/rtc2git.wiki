@@ -5,6 +5,5 @@ Here I want to have an extended description of any noteworthy information of the
 
 TODO:
 * Duration of migration
-* Tips
-* Current State of the programm
+
 
