@@ -1,5 +1,5 @@
 # Tips & Tricks
-The accepting of changes from rtc into a workspace is rather slow
+The accepting of changes from rtc into a workspace is rather slow (In our case 2min+ for accepting one change, allthough this value differs a lot)
 
 There is the possiblity to speed this process a bit up by editing the property file of the jazz scm command line tool.
 
