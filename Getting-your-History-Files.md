@@ -1,0 +1,20 @@
+# Why do I need to provide the history files?
+The result of the compare command in terms of timeline is not correct. 
+The result is ordered by creation date and not by date delivered.
+The history command however, which would be correct in terms of timeline, only 100 results.
+
+These are the reasons why the user needs to provide these files for the migration.
+
+# How I get the complete component history?
+1. Open the to be migrated Stream in your Eclipse
+2. Right-Click a component and select Show --> History
+3. In your history preferences change the property "Entries to show" to an appropriate value (it is necessary that the complete history of the component will be shown)
+4. Select all Entries and press "Copy URL" in the context menu
+5. Copy the links in a editor of your choice and remove everypart, except the uuid of the changeset
+6. Save file as History_YourComponentname.txt and place it in the folder called "History"
+7. Repeat process for each component of your stream
+
+# Aww that sucks, cant just the programm do that for me?
+Sadly, I didnt found a solution. In case you know how to collect this information somehow different, let me know.
+
+(I tried getting it by cli, which has a limit of 100 and by java plain api using IScmRichClientRestService, which has a limit of 1024)
