@@ -15,7 +15,7 @@ These are the reasons why the user needs to provide these files for the migratio
 4. Select all Entries and press "Copy URL" in the context menu
 5. Copy the links in a editor of your choice and remove everything except the uuid (marked green) of the changeset (use search and replace)
 ![Illustration 4](https://github.com/WtfJoke/rtc2git/wiki/resources/showhistory4.png)
-6. Save file as History_YourComponentname.txt and place it in the folder called "History"
+6. Save file as History_YourComponentname_YourStreamName.txt and place it in the folder called "History"
 7. Repeat process for each component of your stream
 
 # Aww that sucks, cant just the programm do that for me?
