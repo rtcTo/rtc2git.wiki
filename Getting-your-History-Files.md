@@ -8,9 +8,13 @@ These are the reasons why the user needs to provide these files for the migratio
 # How I get the complete component history?
 1. Open the to be migrated Stream in your Eclipse
 2. Right-Click a component and select Show --> History
+![Illustration 1](https://github.com/WtfJoke/rtc2git/wiki/resources/showhistory.png)
 3. In your history preferences change the property "Entries to show" to an appropriate value (it is necessary that the complete history of the component will be shown)
+![Illustration 2](https://github.com/WtfJoke/rtc2git/wiki/resources/showhistory2.png)
+![Illustration 3](https://github.com/WtfJoke/rtc2git/wiki/resources/showhistory3.png)
 4. Select all Entries and press "Copy URL" in the context menu
-5. Copy the links in a editor of your choice and remove everypart, except the uuid of the changeset
+5. Copy the links in a editor of your choice and remove everything except the uuid (marked green) of the changeset (use search and replace)
+![Illustration 4](https://github.com/WtfJoke/rtc2git/wiki/resources/showhistory4.png)
 6. Save file as History_YourComponentname.txt and place it in the folder called "History"
 7. Repeat process for each component of your stream
 
