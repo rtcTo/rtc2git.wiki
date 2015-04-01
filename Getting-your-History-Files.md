@@ -1,7 +1,7 @@
 # Why do I need to provide the history files?
 The result of the compare command in terms of timeline is not correct. 
 The result is ordered by creation date and not by date delivered.
-The history command however, which would be correct in terms of timeline, only 100 results.
+The history command however, which would be correct in terms of timeline, returns only 100 results.
 
 These are the reasons why the user needs to provide these files for the migration.
 
