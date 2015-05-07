@@ -4,3 +4,5 @@ Here I want to have an extended description of any noteworthy information of the
 Use the page navigation on the right to find relevant informations.
 
 
+TODO:
+- Whats the best way to use conflicts (--> load workspace in eclipse and use pending changes)
