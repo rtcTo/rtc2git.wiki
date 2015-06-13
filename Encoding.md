@@ -9,3 +9,6 @@ The scm/lscm commands have their own property file to set the encoding.
 Create the file in your jazz-scm tools folder (SCMToolsFolder) where scm/lscm is stored (on Linux ~/.jazz-scm/magic.properties, on Windows C:\Users\USER\AppData\Local\jazz-scm\magic.properties)
 
 You can read m ore about this property file here: https://jazz.net/wiki/bin/view/Main/SCMMagicFile
+
+# Still doesnt work? (Windows)
+Try to set environment-variable JAVA_TOOL_OPTIONS to -Dfile.encoding=UTF8
