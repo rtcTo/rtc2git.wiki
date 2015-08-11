@@ -4,7 +4,7 @@ The accepting of changes from rtc into a workspace is rather slow (In our case 2
 There is the possiblity to speed this process a bit up by editing the property file of the jazz scm command line tool.
 
 ## preferences.properties
-In your user home directory\jazz-scm (in Windows C:\Users\USR\AppData\Local\jazz-scm) is a preferences.properties file.
+In your user home directory\jazz-scm (in Windows C:\Users\USR\AppData\Local\jazz-scm, on Linux ~/.jazz-scm) is a preferences.properties file.
 
 Two options helped to speed up the process
 
