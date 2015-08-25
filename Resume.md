@@ -1,7 +1,7 @@
 # **DEPRECATED**
 
 **No need for doing that anymore. rtc2git detects on itself if the migration should get resumed or not.**
-If there is a git repository already like rtc2git it expects, the migration get resumed
+If there is a git repository already like rtc2git expects it, the migration get resumed automatically
 
 
 ***
