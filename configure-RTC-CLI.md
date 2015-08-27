@@ -1,10 +1,10 @@
 # Path variable
 
-scm or lscm.bat must be available in your console. Add it to your path variable.
+scm or lscm.bat/.sh must be available in your console. Add it to your path variable.
 
 # Configure Java VM
 
-scm and lscm need a Java virtal machine. You should test if scm and lscm is running properly. If you get following error you should change your configuration:
+scm and lscm need a Java virtual machine. You should test if scm and lscm is running properly. If you get following error you should change your configuration:
 
 ```
 $ scm help
