@@ -7,7 +7,7 @@ scm or lscm.bat must be available in your console. Add it to your path variable.
 scm and lscm need a Java virtal machine. You should test if scm and lscm is running properly. If you get following error you should change your configuration:
 
 ```
-$ scm version
+$ scm help
 Error: Could not create the Java Virtual Machine.
 Error: A fatal exception has occurred. Program will exit.
 ~~~~~~~~~~ snip ~~~~~~~~~~
@@ -25,9 +25,8 @@ c:\Program Files\Java\jdk1.8.0_20\bin
 Now you should get some better output:
 
 ```
-$ scm version
-Build-ID: RTC-I20140807-0233
+$ scm help
 
-com.ibm.team.filesystem.cli.client, Version 3.2.300.v20140717_0143
+Syntax: scm [Optionen] [command]
 ~~~~~~~~~~ snip ~~~~~~~~~~
 ```
