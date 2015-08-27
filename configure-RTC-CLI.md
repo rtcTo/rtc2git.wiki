@@ -27,6 +27,6 @@ Now you should get some better output:
 ```
 $ scm help
 
-Syntax: scm [Optionen] [command]
+Syntax: scm [Options] [command]
 ~~~~~~~~~~ snip ~~~~~~~~~~
 ```
