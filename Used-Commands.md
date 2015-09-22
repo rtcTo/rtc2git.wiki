@@ -22,7 +22,7 @@ I list here all used RTC SCM CLI commands with explanation, for what they are us
     * Used for comparing workspace with baseline or stream (in case of stream replace baseline BASELINEUUID with stream STREAMUUID)
     * Shows only incoming changes (--flow directions)
     * Get Name and Email from committer with special pre- & suffix (-C @@{name}@@{email}@@)
-    * Show workitem and comment (-I sw)
+    * Show workitem and comment by component (-I swc)
 * lscm accept --changes REVISIONUUID --overwrite-uncommitted
     * Accept a given change into workdirectory and workspace
 
