@@ -18,7 +18,7 @@ I list here all used RTC SCM CLI commands with explanation, for what they are us
 ### Comparing
 * lscm --show-alias n --show-uuid y list components -v -r REPO STREAM
     * List components of a stream, used for reading component (name & uuid) and baseline (name & uuid)
-* lscm --show-alias n --show-uuid y compare ws WORKSPACENAME baseline BASELINEUUID -r REPO -I sw -C @@{name}@@{email}@@ --flow-directions i -D DATEFORMAT
+* lscm --show-alias n --show-uuid y compare ws WORKSPACENAME baseline BASELINEUUID -r REPO -I swc -C @@{name}@@{email}@@ --flow-directions i -D DATEFORMAT
     * Used for comparing workspace with baseline or stream (in case of stream replace baseline BASELINEUUID with stream STREAMUUID)
     * Shows only incoming changes (--flow directions)
     * Get Name and Email from committer with special pre- & suffix (-C @@{name}@@{email}@@)
