@@ -30,9 +30,9 @@ $ scm help
 Syntax: scm [Options] [command]
 ~~~~~~~~~~ snip ~~~~~~~~~~
 ```
-# Set language to english
+# Set language to English
 
-rtc2git needs an english installation of rtc cli. In order to ensure that please insert the following vmargs entry in `scmtools/eclipse/scm.ini`:
+rtc2git needs an English installation of rtc cli. In order to ensure that, please insert the following vmargs entry in `scmtools/eclipse/scm.ini`:
 ```
 -Dosgi.nl=en_US
 ```
