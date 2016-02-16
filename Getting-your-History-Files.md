@@ -22,3 +22,7 @@ These are the reasons why the user needs to provide these files for the migratio
 Sadly, I didnt found a solution. In case you know how to collect this information somehow different, let me know.
 
 (I tried getting it by cli, which has a limit of 100 and by java plain api using IScmRichClientRestService, which has a limit of 1024) There is a [defect](https://jazz.net/jazz/web/projects/Rational%20Team%20Concert#action=com.ibm.team.workitem.viewWorkItem&id=350617) which hopefuly solves this problem
+
+# Still want to try to do it automatically?
+Some users reported that it works just fine for them, collecting the changes automatically.
+Check out [getRTCHistory](https://github.com/PernusBernus/getRTCHistory) for a small shell-script, which was contributed from a kindly user
