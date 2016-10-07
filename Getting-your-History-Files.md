@@ -21,7 +21,7 @@ These are the reasons why the user needs to provide these files for the migratio
 # Aww that sucks, cant just the programm do that for me?
 Sadly, I didnt found a solution. In case you know how to collect this information somehow different, let me know.
 
-(I tried getting it by cli, which has a limit of 100 and by java plain api using IScmRichClientRestService, which has a limit of 1024) There is a [defect](https://jazz.net/jazz/web/projects/Rational%20Team%20Concert#action=com.ibm.team.workitem.viewWorkItem&id=350617) which hopefuly solves this problem
+(I tried getting it by cli, which has a limit of 100 and by java plain api using IScmRichClientRestService, which has a limit of 1024) There is a [defect](https://jazz.net/jazz/web/projects/Rational%20Team%20Concert#action=com.ibm.team.workitem.viewWorkItem&id=350617) which hopefully solves this problem
 
 # Still want to try to do it automatically?
 Some users reported that it works just fine for them, collecting the changes automatically.
