@@ -39,7 +39,7 @@ I list here all used RTC SCM CLI commands with explanation, for what they are us
     * Set a component to a specific baseline
 
 
-A good overview over a couple of commands can be found [here] (http://www.ibm.com/developerworks/rational/library/rational-team-concert-command-line-reference/)
+A good overview over a couple of commands can be found [here] (http://www.ibm.com/developerworks/rational/library/rational-team-concert-command-line-reference/) or [here for different server versions](http://www.ibm.com/support/knowledgecenter/SSCP65_6.0.2/com.ibm.team.scm.doc/topics/r_scm_cli_scm.html)
 
 
 
