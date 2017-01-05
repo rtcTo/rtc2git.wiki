@@ -1,5 +1,3 @@
-# Migrating multiple streams into one git repo
-
 If you want to migrate multiple streams to one git repo, following steps are needed:
 
 1. Finish Migration of 1 Stream.
