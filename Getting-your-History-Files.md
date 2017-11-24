@@ -1,3 +1,8 @@
+# When do I need to get the history files
+Only when you specify [UseProvidedHistory=True in the config](https://github.com/rtcTo/rtc2git/blob/develop/config.ini.sample#L33). 
+In this case its also necessary that you reset your workspace to the oldest possible state, described [here](https://github.com/rtcTo/rtc2git/wiki/Resetting-your-workspace-to-an-older-state)
+
+
 # Why do I need to provide the history files?
 The result of the compare command in terms of timeline is not correct. 
 The result is ordered by creation date and not by date delivered.
