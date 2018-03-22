@@ -10,7 +10,7 @@ In order to accept old changes, you need to reset the workspace to the very begi
 3. Select "Replace with" --> "Baseline"
 4. Scroll down to the very beginning and select "Initial Baseline" and hit ok
 
-It should look similar like that (its a screenshot of showing history, but there is the entry replace with I meant in 3.)
+**Screenshot doesnt show exact spot** (its a screenshot of showing history, but there is the entry replace with I meant in 3.)
 ![Replace-With](https://github.com/WtfJoke/rtc2git/wiki/resources/showhistory.png)
 
 PRO-Tipp: Clone the workspace after you have replaced each component with the initial baseline, in case you need to restart your migration you just clone it again and run the migration on the newly cloned workspace.
