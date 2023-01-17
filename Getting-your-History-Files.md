@@ -31,3 +31,6 @@ Sadly, I didnt found a solution. In case you know how to collect this informatio
 # Still want to try to do it automatically?
 Some users [(1)](https://github.com/rtcTo/rtc2git/issues/115) reported that it works just fine for them, collecting the changes automatically.
 Check out [getRTCHistory](https://github.com/PernusBernus/getRTCHistory) for a small shell-script, which was contributed from a kindly user
+
+Alternatively you can try to the following script:
+https://gist.github.com/buster3/be2541cb32dfc48e863f2ffa8155e685
